@@ -7,7 +7,6 @@
 <button onclick="count = -1; addOne()">Reset</button>
 
 <script>
-  <script>
   let count = Number(localStorage.getItem("count"));
   document.getElementById("number").textContent = count;
 
@@ -16,5 +15,4 @@
     document.getElementById("number").textContent = count;
     localStorage.setItem("count", count);
   }
-</script>
 </script>
